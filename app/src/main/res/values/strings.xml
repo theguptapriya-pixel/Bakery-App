@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Priya Shop</string>
+    <string name="landing_badge">New season picks</string>
+    <string name="landing_title">Shop everyday favorites in one place</string>
+    <string name="landing_subtitle">Fresh fashion, home essentials, and electronics with quick checkout and friendly prices.</string>
+    <string name="hero_offer">Up to 40% off</string>
+    <string name="hero_offer_detail">Limited deals on curated products this week.</string>
+    <string name="categories_title">Popular categories</string>
+    <string name="category_fashion">Fashion</string>
+    <string name="category_electronics">Electronics</string>
+    <string name="category_home">Home</string>
+    <string name="shop_now">Login to start shopping</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to continue to your cart and saved products.</string>
+    <string name="email_label">Email address</string>
+    <string name="email_hint">name@example.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="signup_hint">New here? Create an account after this demo screen.</string>
+    <string name="login_error">Please enter both email and password.</string>
+    <string name="login_success">Login screen is working.</string>
+</resources>
