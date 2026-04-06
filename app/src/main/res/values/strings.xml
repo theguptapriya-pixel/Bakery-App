@@ -34,7 +34,11 @@
     <string name="password_label">Password</string>
     <string name="password_hint">Enter password</string>
     <string name="sign_in">Sign in</string>
-    <string name="signup_hint">New here? Create an account after this demo screen.</string>
+    <string name="signup_hint">Demo login: username priya, password bakery123</string>
     <string name="login_error">Please enter both username and password.</string>
-    <string name="login_success">Bakery login screen is working.</string>
+    <string name="login_invalid">Invalid username or password.</string>
+    <string name="login_success">Login successful.</string>
+    <string name="logged_in_button">Logged in as priya</string>
+    <string name="logged_in_message">Welcome back, priya.</string>
+    <string name="checkout_demo_message">Checkout will be added when the backend is ready.</string>
 </resources>

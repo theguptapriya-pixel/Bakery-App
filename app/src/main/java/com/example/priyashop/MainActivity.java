@@ -23,9 +23,20 @@ public class MainActivity extends Activity {
         Button chocolateCakeButton = findViewById(R.id.chocolateCakeButton);
         Button croissantButton = findViewById(R.id.croissantButton);
 
+        boolean isLoggedIn = getIntent().getBooleanExtra("is_logged_in", false);
+
+        if (isLoggedIn) {
+            loginButton.setText(R.string.logged_in_button);
+            showMessage(getString(R.string.logged_in_message));
+        }
+
         loginButton.setOnClickListener(view -> {
-            Intent intent = new Intent(MainActivity.this, LoginActivity.class);
-            startActivity(intent);
+            if (isLoggedIn) {
+                showMessage(getString(R.string.checkout_demo_message));
+            } else {
+                Intent intent = new Intent(MainActivity.this, LoginActivity.class);
+                startActivity(intent);
+            }
         });
 
         menuButton.setOnClickListener(view -> showMessage("Fresh menu coming up."));

@@ -5,7 +5,16 @@ A simple Java-based online bakery e-commerce demo app for Android Studio.
 ## Screens
 
 - Interactive bakery landing page with a fresh menu button, bakery categories, featured products, add-to-cart demo buttons, and a login button.
-- Login page with username and password inputs plus basic empty-field validation.
+- Login page with frontend-only username and password validation.
+
+## Demo Login
+
+Use this demo account on the login page:
+
+- Username: `priya`
+- Password: `bakery123`
+
+Any other username or password will show an invalid login message. This is handled in the Android Java frontend only, because there is no backend yet.
 
 ## How To Run In Android Studio
 
